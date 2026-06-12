@@ -1,0 +1,74 @@
+[
+  {
+    "backgroundPath": "assets/sprites/battle/background_1.png",
+    "enemyGroups": [
+      { "path": "assets/data/battle/block_1/enemy_a.json", "weight": 1 },
+      { "path": "assets/data/battle/block_1/enemy_b.json", "weight": 1 }
+    ],
+    "minEnemies": 1,
+    "maxEnemies": 3,
+    "chestPath": "assets/data/battle/block_0/chest.json",
+    "bossPath": "assets/data/battle/block_1/boss.json",
+    "soundtrackPath": "assets/sounds/soundtrack_1.wav"
+  },
+  {
+    "backgroundPath": "assets/sprites/battle/background_1.png",
+    "enemyGroups": [
+      { "path": "assets/data/battle/block_1/enemy_a.json", "weight": 1 },
+      { "path": "assets/data/battle/block_1/enemy_b.json", "weight": 1 }
+    ],
+    "minEnemies": 1,
+    "maxEnemies": 3,
+    "chestPath": "assets/data/battle/block_0/chest.json",
+    "bossPath": "assets/data/battle/block_1/boss.json",
+    "soundtrackPath": "assets/sounds/soundtrack_1.wav"
+  },
+  {
+    "backgroundPath": "assets/sprites/battle/background_2.png",
+    "enemyGroups": [
+      { "path": "assets/data/battle/block_2/enemy_a.json", "weight": 1 },
+      { "path": "assets/data/battle/block_2/enemy_b.json", "weight": 1 }
+    ],
+    "minEnemies": 1,
+    "maxEnemies": 3,
+    "chestPath": "assets/data/battle/block_0/chest.json",
+    "bossPath": "assets/data/battle/block_2/boss.json",
+    "soundtrackPath": "assets/sounds/soundtrack_2.wav"
+  },
+  {
+    "backgroundPath": "assets/sprites/battle/background_3.png",
+    "enemyGroups": [
+      { "path": "assets/data/battle/block_3/enemy_a.json", "weight": 1 },
+      { "path": "assets/data/battle/block_3/enemy_b.json", "weight": 1 }
+    ],
+    "minEnemies": 1,
+    "maxEnemies": 3,
+    "chestPath": "assets/data/battle/block_0/chest.json",
+    "bossPath": "assets/data/battle/block_3/boss.json",
+    "soundtrackPath": "assets/sounds/soundtrack_3.wav"
+  },
+  {
+    "backgroundPath": "assets/sprites/battle/background_4.png",
+    "enemyGroups": [
+      { "path": "assets/data/battle/block_4/enemy_a.json", "weight": 1 },
+      { "path": "assets/data/battle/block_4/enemy_b.json", "weight": 1 }
+    ],
+    "minEnemies": 1,
+    "maxEnemies": 3,
+    "chestPath": "assets/data/battle/block_0/chest.json",
+    "bossPath": "assets/data/battle/block_4/boss.json",
+    "soundtrackPath": "assets/sounds/soundtrack_4.wav"
+  },
+  {
+    "backgroundPath": "assets/sprites/battle/background_5.png",
+    "enemyGroups": [
+      { "path": "assets/data/battle/block_5/enemy_a.json", "weight": 1 },
+      { "path": "assets/data/battle/block_5/enemy_b.json", "weight": 1 }
+    ],
+    "minEnemies": 1,
+    "maxEnemies": 3,
+    "chestPath": "assets/data/battle/block_0/chest.json",
+    "bossPath": "assets/data/battle/block_5/boss.json",
+    "soundtrackPath": "assets/sounds/soundtrack_5.wav"
+  }
+]

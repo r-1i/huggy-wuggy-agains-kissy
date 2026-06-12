@@ -1,0 +1,82 @@
+[
+  {
+    "id": "pop_it_dart",
+    "name": "Rainbow Pop-it",
+    "type": "weapon",
+    "effectValue": 2,
+    "price": 15,
+    "spritePath": "assets/sprites/items/pop_it_0.png"
+  },
+  {
+    "id": "bubble_blaster",
+    "name": "Galaxy Pop-it",
+    "type": "weapon",
+    "effectValue": 3,
+    "price": 25,
+    "spritePath": "assets/sprites/items/pop_it_1.png"
+  },
+  {
+    "id": "rainbow_popper",
+    "name": "Patriot Pop-it",
+    "type": "weapon",
+    "effectValue": 4,
+    "price": 40,
+    "spritePath": "assets/sprites/items/pop_it_2.png"
+  },
+  {
+    "id": "signal",
+    "name": "Signal Pop-it",
+    "type": "weapon",
+    "effectValue": 8,
+    "price": 120,
+    "spritePath": "assets/sprites/items/pop_it_3.png"
+  },
+  {
+    "id": "strawberry",
+    "name": "Strawberry Pop-it",
+    "type": "weapon",
+    "effectValue": 10,
+    "price": 150,
+    "spritePath": "assets/sprites/items/pop_it_4.png"
+  },
+  {
+    "id": "pop_it_shield",
+    "name": "White Simple",
+    "type": "armor",
+    "effectValue": 10,
+    "price": 20,
+    "spritePath": "assets/sprites/items/simpl_0.png"
+  },
+  {
+    "id": "bubble_vest",
+    "name": "Circle Simple",
+    "type": "armor",
+    "effectValue": 15,
+    "price": 50,
+    "spritePath": "assets/sprites/items/simpl_1.png"
+  },
+  {
+    "id": "pop_it_fortress",
+    "name": "Unicorn Simple",
+    "type": "armor",
+    "effectValue": 30,
+    "price": 100,
+    "spritePath": "assets/sprites/items/simpl_2.png"
+  },
+  {
+    "id": "glass",
+    "name": "Glass Simple",
+    "type": "armor",
+    "effectValue": 35,
+    "price": 70,
+    "spritePath": "assets/sprites/items/simpl_3.png"
+  },
+  {
+    "id": "spiner",
+    "name": "Spiner Simple",
+    "type": "armor",
+    "effectValue": 50,
+    "price": 110,
+    "spritePath": "assets/sprites/items/simpl_4.png"
+  }
+]

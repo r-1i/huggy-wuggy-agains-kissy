@@ -1,0 +1,26 @@
+{
+  "name": "Pop-It Crawler",
+  "hp": 17,
+  "damage": 5,
+  "spritePath": "assets/sprites/battle/enemy_3_0.png",
+  "lootTable": {
+    "itemCountMin": 0,
+    "itemCountMax": 1,
+    "coinsMin":15,
+    "coinsMax": 26,
+    "items": [
+      {
+        "itemId": "spiner",
+        "weight": 60,
+        "minQuantity": 1,
+        "maxQuantity": 1
+      },
+      {
+        "itemId": "strawberry",
+        "weight": 40,
+        "minQuantity": 1,
+        "maxQuantity": 1
+      }
+    ]
+  }
+}

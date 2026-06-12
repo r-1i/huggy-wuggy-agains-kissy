@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Huggy Wuggy",
+    "maxHp": 10,
+    "damage": 1,
+    "price": 0,
+    "minTavernLevel": 1,
+    "spritePath": "assets/sprites/heroes/hero_blue.png",
+    "iconPath": "assets/sprites/icons/hero_blue_icon.png"
+  },
+  {
+    "name": "Kissy Missy",
+    "maxHp": 15,
+    "damage": 3,
+    "price": 20,
+    "minTavernLevel": 1,
+    "spritePath": "assets/sprites/heroes/hero_red.png",
+    "iconPath": "assets/sprites/icons/hero_red_icon.png"
+  },
+  {
+    "name": "Poppy",
+    "maxHp": 25,
+    "damage": 5,
+    "price": 40,
+    "minTavernLevel": 2,
+    "spritePath": "assets/sprites/heroes/hero_yellow.png",
+    "iconPath": "assets/sprites/icons/hero_yellow_icon.png"
+  },
+  {
+    "name": "Bunzo Bunny",
+    "maxHp": 30,
+    "damage": 7,
+    "price": 120,
+    "minTavernLevel": 3,
+    "spritePath": "assets/sprites/heroes/hero_green.png",
+    "iconPath": "assets/sprites/icons/hero_green_icon.png"
+  }
+]

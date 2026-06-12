@@ -1,0 +1,16 @@
+{
+  "name": "Pop-It Crawler",
+  "hp": 4,
+  "damage": 2,
+  "spritePath": "assets/sprites/battle/enemy_1_0.png",
+  "lootTable": {
+    "itemCountMin": 0,
+    "itemCountMax": 1,
+    "coinsMin": 6,
+    "coinsMax": 12,
+    "items": [
+      { "itemId": "pop_it_dart", "weight": 60, "minQuantity": 1, "maxQuantity": 1 },
+      { "itemId": "pop_it_shield", "weight": 40, "minQuantity": 1, "maxQuantity": 1 }
+    ]
+  }
+}

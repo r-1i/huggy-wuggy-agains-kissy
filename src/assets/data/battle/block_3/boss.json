@@ -1,0 +1,16 @@
+{
+  "name": "Big Pop-It",
+  "hp": 60,
+  "damage": 5,
+  "spritePath": "assets/sprites/battle/boss_3.png",
+  "lootTable": {
+    "itemCountMin": 1,
+    "itemCountMax": 1,
+    "coinsMin": 200,
+    "coinsMax": 240,
+    "items": [
+      { "itemId": "rainbow_popper", "weight": 50, "minQuantity": 1, "maxQuantity": 1 },
+      { "itemId": "pop_it_fortress", "weight": 50, "minQuantity": 1, "maxQuantity": 1 }
+    ]
+  }
+}
